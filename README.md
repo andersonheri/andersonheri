@@ -43,6 +43,7 @@ Estudo como o Estado brasileiro responde ao imprevisto: **federalismo, capacidad
 </div>
 
 - **[acR](https://github.com/andersonheri/acR)** — pacote em R para análise de conteúdo em Ciência Política, com pipeline integrado qualitativo (LLMs) e quantitativo
+- **[pvalooza](https://github.com/andersonheri/pvalooza)** — site do Festival de Métodos Pvalooza: curso gratuito e online de análise de conteúdo automatizada em R, de 15 a 19 de fevereiro de 2027 ([programa](https://ahenriquecp.com/pvalooza/))
 - **[andersonheri.github.io](https://github.com/andersonheri/andersonheri.github.io)** — código-fonte do meu site acadêmico ([ahenriquecp.com](https://ahenriquecp.com))
 - **[prevencao-risco-desastre-brasil](https://github.com/andersonheri/prevencao-risco-desastre-brasil)** — dados e scripts do artigo sobre políticas de prevenção de risco e desastres no Brasil (2012–2019)
 - **[agentic-research-template](https://github.com/andersonheri/agentic-research-template)** — template de governança para pesquisa assistida por agentes de IA (Claude Code, Antigravity, Aider)
